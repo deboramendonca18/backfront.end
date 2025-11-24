@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <header>
+        <h1>Contato</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="projetos.html">Projetos</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Entre em contato</h2>
+            <form action="https://formsubmit.co/SEU-EMAIL" method="POST">
+                <label for="email">Seu e-mail:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" required></textarea>
+
+                <!-- Redireciona para agradecimento.html -->
+                <input type="hidden" name="_next" value="http://localhost/meu-portfolio/agradecimento.html">
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Você também pode me encontrar no <a href="https://www.linkedin.com/in/debora-mendon%C3%A7a-7739b91a4/" target="_blank">LinkedIn</a></p>
+    </footer>
+</body>
+</html>

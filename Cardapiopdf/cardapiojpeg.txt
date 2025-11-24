@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cardápio - Toca do Javali</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      background-color: #fdfcf9;
+      color: #333;
+    }
+    h1 {
+      text-align: center;
+      color: #4b2e13;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 30px;
+    }
+    th, td {
+      border: 1px solid #999;
+      padding: 12px;
+      text-align: left;
+    }
+    th {
+      background-color: #e0c7a3;
+    }
+    tr:nth-child(even) {
+      background-color: #f7f3ec;
+    }
+  </style>
+</head>
+<body>
+  <h1>Cardápio - Hamburgueria Toca do Javali</h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Hambúrguer</th>
+        <th>Descrição</th>
+        <th>Preço</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>O Clássico do Javali</td>
+        <td>Suculento blend de 180g, queijo cheddar, alface, tomate e maionese especial.</td>
+        <td>R$ 28,00</td>
+      </tr>
+      <tr>
+        <td>O Supremo da Toca</td>
+        <td>Blend de 200g, cheddar cremoso, bacon crocante e cebola crispy.</td>
+        <td>R$ 35,00</td>
+      </tr>
+      <tr>
+        <td>O Defumado do Lenhador</td>
+        <td>Blend de 180g defumado no fogo, queijo provolone, picles, cebola roxa e molho defumado.</td>
+        <td>R$ 32,00</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>
